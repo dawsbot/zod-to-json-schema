@@ -3,3 +3,4 @@ tsconfig*
 test
 coverage
 dist-test*
+.prettierrc.json
